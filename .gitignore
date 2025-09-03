@@ -1,43 +1,28 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
 # Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
 .dart_tool/
+.packages
+.pub/
+build/
 .flutter-plugins
 .flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
+.melos_tool
 
-# Symbolication related
-app.*.symbols
+# Android related
+*.gradle
+/local.properties
+/.idea
+.gradle/
+/captures/
+/outputs/
 
-# Obfuscation related
-app.*.map.json
+# iOS/Xcode related
+Pods/
+*.xcworkspace
+*.xcuserdata
+DerivedData/
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Misc
+*.log
